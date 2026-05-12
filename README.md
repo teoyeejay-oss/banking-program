@@ -2,7 +2,7 @@
 
 ## A simple banking system build with Python
 
-##function
--check balance
--deposit money 
--withdraw money 
+## Features
+- Check balance
+- Deposit money 
+- Withdraw money 
