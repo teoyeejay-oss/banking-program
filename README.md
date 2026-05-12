@@ -1,6 +1,6 @@
 # banking-program
 
-## A simple banking system buuld with Python
+## A simple banking system build with Python
 
 ##function
 -check balance
