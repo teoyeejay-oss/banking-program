@@ -6,3 +6,6 @@
 - Check balance
 - Deposit money 
 - Withdraw money 
+
+## How to run 
+Python "banking program.py"
